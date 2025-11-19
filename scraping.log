@@ -1,0 +1,329 @@
+Loading companies data...
+Loaded 254 companies
+Starting to scrape ALL companies...
+Resuming from company 4...
+Continuing to scrape 251 remaining companies...
+Delay between requests: 1.5 seconds
+
+[4/254] Processing...
+
+Scraping: Aegis Software Pvt. Ltd. (https://aegishms.com/)
+  Checking job portal: https://aegishms.com/hiring
+  Error fetching https://aegishms.com/hiring: HTTP Error 404: Not Found
+  Checking job portal: https://aegishms.com/recruitment
+  Error fetching https://aegishms.com/recruitment: HTTP Error 404: Not Found
+  Checking job portal: https://aegishms.com/work-with-us
+  Error fetching https://aegishms.com/work-with-us: HTTP Error 404: Not Found
+  Error fetching https://aegishms.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://aegishms.com/get-in-touch: HTTP Error 404: Not Found
+  Found 0 email(s), 5 job portal(s)
+
+[5/254] Processing...
+
+Scraping: Agile Solutions (https://agile.com.np)
+  Checking job portal: https://agile.com.np/we-are-hiring
+  Error fetching https://agile.com.np/we-are-hiring: HTTP Error 404: Not Found
+  Checking job portal: https://agile.com.np/vacancies
+  Error fetching https://agile.com.np/vacancies: HTTP Error 404: Not Found
+  Checking job portal: https://agile.com.np/work-with-us
+  Error fetching https://agile.com.np/work-with-us: HTTP Error 404: Not Found
+  Error fetching https://agile.com.np/contact-us: HTTP Error 404: Not Found
+  Error fetching https://agile.com.np/get-in-touch: HTTP Error 404: Not Found
+  Found 1 email(s), 5 job portal(s)
+
+[6/254] Processing...
+
+Scraping: AITC International Pvt. Ltd. (https://aitc.ai)
+  Checking job portal: https://aitc.ai/open-positions
+  Error fetching https://aitc.ai/open-positions: HTTP Error 404: Not Found
+  Checking job portal: https://aitc.ai/work-with-us
+  Error fetching https://aitc.ai/work-with-us: HTTP Error 404: Not Found
+  Checking job portal: https://aitc.ai/job
+  Error fetching https://aitc.ai/job: HTTP Error 404: Not Found
+  Error fetching https://aitc.ai/contact: HTTP Error 404: Not Found
+  Error fetching https://aitc.ai/get-in-touch: HTTP Error 404: Not Found
+  Found 1 email(s), 5 job portal(s)
+
+[7/254] Processing...
+
+Scraping: Allied Netlink Technology Pvt. Ltd. (https://ant.com.np/)
+  Error fetching https://ant.com.np/: HTTP Error 503: Service Unavailable
+  Error fetching https://ant.com.np/contact: HTTP Error 503: Service Unavailable
+  Error fetching https://ant.com.np/contact-us: HTTP Error 503: Service Unavailable
+  Error fetching https://ant.com.np/get-in-touch: HTTP Error 503: Service Unavailable
+  Found 0 email(s), 0 job portal(s)
+
+[8/254] Processing...
+
+Scraping: Ambarkaar Software Pvt. Ltd. (https://compliancequest.com/)
+  Checking job portal: https://compliancequest.com/we-are-hiring
+  Error fetching https://compliancequest.com/we-are-hiring: HTTP Error 404: Not Found
+  Checking job portal: https://compliancequest.com/work-with-us
+  Checking job portal: https://compliancequest.com/job
+  Error fetching https://compliancequest.com/job: HTTP Error 404: Not Found
+  Error fetching https://compliancequest.com/get-in-touch: HTTP Error 404: Not Found
+  Found 6 email(s), 5 job portal(s)
+
+[9/254] Processing...
+
+Scraping: Amnil Technologies Pvt. Ltd. (https://amniltech.com/)
+  Checking job portal: https://amniltech.com/careers
+  Checking job portal: https://amniltech.com/jobs
+  Checking job portal: https://amniltech.com/job
+  Found 1 email(s), 5 job portal(s)
+
+[10/254] Processing...
+
+Scraping: Amsoft Technologies (https://amsoft.com.np)
+  Checking job portal: https://amsoft.com.np/hiring
+  Error fetching https://amsoft.com.np/hiring: HTTP Error 404: Not Found
+  Checking job portal: https://amsoft.com.np/opportunities
+  Error fetching https://amsoft.com.np/opportunities: HTTP Error 404: Not Found
+  Checking job portal: https://amsoft.com.np/vacancies
+  Error fetching https://amsoft.com.np/vacancies: HTTP Error 404: Not Found
+  Error fetching https://amsoft.com.np/contact: HTTP Error 404: Not Found
+  Error fetching https://amsoft.com.np/contact-us: HTTP Error 404: Not Found
+  Error fetching https://amsoft.com.np/get-in-touch: HTTP Error 404: Not Found
+  Found 0 email(s), 5 job portal(s)
+
+[11/254] Processing...
+
+Scraping: Anubhabi Technologies Pvt. Ltd. (https://www.anubhabi.com/)
+  Checking job portal: https://www.anubhabi.com/products/jobportal
+  Checking job portal: https://www.anubhabi.com/career
+  Error fetching https://www.anubhabi.com/career: HTTP Error 404: Not Found
+  Checking job portal: https://www.anubhabi.com/vacancies
+  Error fetching https://www.anubhabi.com/vacancies: HTTP Error 404: Not Found
+  Error fetching https://www.anubhabi.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://www.anubhabi.com/get-in-touch: HTTP Error 404: Not Found
+  Found 1 email(s), 5 job portal(s)
+
+[12/254] Processing...
+
+Scraping: Aspark Systems (https://asparksys.com/)
+  Checking job portal: https://asparksys.com/opportunities
+  Checking job portal: https://asparksys.com/careers
+  Checking job portal: https://asparksys.com/career
+  Found 0 email(s), 5 job portal(s)
+
+[13/254] Processing...
+
+Scraping: Asterdio Inc. (https://asterdio.com/)
+  Checking job portal: https://asterdio.com/job-openings/
+  Checking job portal: https://asterdio.com/vacancies
+  Error fetching https://asterdio.com/vacancies: HTTP Error 404: Not Found
+  Checking job portal: https://asterdio.com/job
+  Error fetching https://asterdio.com/get-in-touch: HTTP Error 404: Not Found
+  Found 0 email(s), 5 job portal(s)
+  Progress saved (13/254 companies)
+
+[14/254] Processing...
+
+Scraping: Astra Softech Pvt. Ltd. (https://www.astrasoftech.com/)
+  Checking job portal: https://www.astrasoftech.com/career
+  Checking job portal: https://www.astrasoftech.com/opportunities
+  Error fetching https://www.astrasoftech.com/opportunities: HTTP Error 404: Not Found
+  Checking job portal: https://www.astrasoftech.com/job
+  Error fetching https://www.astrasoftech.com/job: HTTP Error 404: Not Found
+  Error fetching https://www.astrasoftech.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://www.astrasoftech.com/get-in-touch: HTTP Error 404: Not Found
+  Found 1 email(s), 5 job portal(s)
+
+[15/254] Processing...
+
+Scraping: Astranix Technologies Pvt. Ltd. (https://astranix.com)
+  Checking job portal: https://astranix.com/join-us
+  Error fetching https://astranix.com/join-us: HTTP Error 404: Not Found
+  Checking job portal: https://astranix.com/recruitment
+  Error fetching https://astranix.com/recruitment: HTTP Error 404: Not Found
+  Checking job portal: https://astranix.com/careers
+  Error fetching https://astranix.com/get-in-touch: HTTP Error 404: Not Found
+  Found 3 email(s), 5 job portal(s)
+
+[16/254] Processing...
+
+Scraping: Atlas Tek Pvt. Ltd. (https://atlastek.com.np)
+  Checking job portal: https://atlastek.com.np/job
+  Error fetching https://atlastek.com.np/job: HTTP Error 404: Not Found
+  Checking job portal: https://atlastek.com.np/work-with-us
+  Error fetching https://atlastek.com.np/work-with-us: HTTP Error 404: Not Found
+  Checking job portal: https://atlastek.com.np/vacancies
+  Error fetching https://atlastek.com.np/vacancies: HTTP Error 404: Not Found
+  Error fetching https://atlastek.com.np/contact-us: HTTP Error 404: Not Found
+  Error fetching https://atlastek.com.np/get-in-touch: HTTP Error 404: Not Found
+  Found 1 email(s), 5 job portal(s)
+
+[17/254] Processing...
+
+Scraping: Avoloft Technologies (https://avoloft.com/)
+  Checking job portal: https://avoloft.com/jobs
+  Error fetching https://avoloft.com/jobs: HTTP Error 404: Not Found
+  Checking job portal: https://avoloft.com/hiring
+  Error fetching https://avoloft.com/hiring: HTTP Error 404: Not Found
+  Checking job portal: https://avoloft.com/recruitment
+  Error fetching https://avoloft.com/recruitment: HTTP Error 404: Not Found
+  Error fetching https://avoloft.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://avoloft.com/get-in-touch: HTTP Error 404: Not Found
+  Found 2 email(s), 5 job portal(s)
+
+[18/254] Processing...
+
+Scraping: Awecode (https://awecode.com/)
+  Checking job portal: https://awecode.com/hiring
+  Error fetching https://awecode.com/hiring: HTTP Error 404: Not Found
+  Checking job portal: https://awecode.com/recruitment
+  Error fetching https://awecode.com/recruitment: HTTP Error 404: Not Found
+  Checking job portal: https://awecode.com/job
+  Error fetching https://awecode.com/job: HTTP Error 404: Not Found
+  Error fetching https://awecode.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://awecode.com/get-in-touch: HTTP Error 404: Not Found
+  Found 0 email(s), 5 job portal(s)
+
+[19/254] Processing...
+
+Scraping: Ayat Digital Pvt. Ltd. (https://www.ayatdigital.com/)
+  Checking job portal: https://www.ayatdigital.com/recruitment
+  Error fetching https://www.ayatdigital.com/recruitment: HTTP Error 404: Not Found
+  Checking job portal: https://www.ayatdigital.com/vacancies
+  Error fetching https://www.ayatdigital.com/vacancies: HTTP Error 404: Not Found
+  Checking job portal: https://www.ayatdigital.com/opportunities
+  Error fetching https://www.ayatdigital.com/opportunities: HTTP Error 404: Not Found
+  Error fetching https://www.ayatdigital.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://www.ayatdigital.com/get-in-touch: HTTP Error 404: Not Found
+  Found 2 email(s), 5 job portal(s)
+
+[20/254] Processing...
+
+Scraping: Axios Softwork (https://axiossoftworks.com/)
+  Checking job portal: https://axiossoftworks.com/career
+  Checking job portal: https://axiossoftworks.com/we-are-hiring
+  Checking job portal: https://axiossoftworks.com/open-positions
+  Found 0 email(s), 5 job portal(s)
+
+[21/254] Processing...
+
+Scraping: Bajra Technologies (https://bajratechnologies.com/)
+  Checking job portal: https://bajratechnologies.com/job
+  Error fetching https://bajratechnologies.com/job: HTTP Error 404: NOT FOUND
+  Checking job portal: https://bajratechnologies.com/opportunities
+  Error fetching https://bajratechnologies.com/opportunities: HTTP Error 404: NOT FOUND
+  Checking job portal: https://bajratechnologies.com/open-positions
+  Error fetching https://bajratechnologies.com/open-positions: HTTP Error 404: NOT FOUND
+  Error fetching https://bajratechnologies.com/contact: HTTP Error 404: NOT FOUND
+  Error fetching https://bajratechnologies.com/get-in-touch: HTTP Error 404: NOT FOUND
+  Found 0 email(s), 5 job portal(s)
+
+[22/254] Processing...
+
+Scraping: BatchNepal Consultancy (https://batchnepal.com/)
+  Checking job portal: https://batchnepal.com/jobs
+  Error fetching https://batchnepal.com/jobs: HTTP Error 404: Not Found
+  Checking job portal: https://batchnepal.com/join-us
+  Error fetching https://batchnepal.com/join-us: HTTP Error 404: Not Found
+  Checking job portal: https://batchnepal.com/we-are-hiring
+  Error fetching https://batchnepal.com/we-are-hiring: HTTP Error 404: Not Found
+  Error fetching https://batchnepal.com/contact: HTTP Error 404: Not Found
+  Error fetching https://batchnepal.com/get-in-touch: HTTP Error 404: Not Found
+  Found 2 email(s), 5 job portal(s)
+
+[23/254] Processing...
+
+Scraping: BerryBytes (https://www.berrybytes.com/)
+  Checking job portal: https://www.berrybytes.com/opportunities
+  Error fetching https://www.berrybytes.com/opportunities: HTTP Error 404: Not Found
+  Checking job portal: https://www.berrybytes.com/job
+  Error fetching https://www.berrybytes.com/job: HTTP Error 404: Not Found
+  Checking job portal: https://www.berrybytes.com/careers
+  Error fetching https://www.berrybytes.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://www.berrybytes.com/get-in-touch: HTTP Error 404: Not Found
+  Found 0 email(s), 5 job portal(s)
+  Progress saved (23/254 companies)
+
+[24/254] Processing...
+
+Scraping: Bhoos Games (https://www.bhoos.com/)
+  Checking job portal: https://www.bhoos.com/careers/#vacancy
+  Checking job portal: https://www.bhoos.com/job
+  Error fetching https://www.bhoos.com/job: HTTP Error 404: Not Found
+  Checking job portal: https://www.bhoos.com/vacancies
+  Error fetching https://www.bhoos.com/vacancies: HTTP Error 404: Not Found
+  Error fetching https://www.bhoos.com/contact: HTTP Error 404: Not Found
+  Error fetching https://www.bhoos.com/get-in-touch: HTTP Error 404: Not Found
+  Found 1 email(s), 5 job portal(s)
+
+[25/254] Processing...
+
+Scraping: Bidhee Pvt. Ltd. (https://www.bidhee.com/)
+  Checking job portal: https://www.bidhee.com/we-are-hiring
+  Error fetching https://www.bidhee.com/we-are-hiring: HTTP Error 404: Not Found
+  Checking job portal: https://www.bidhee.com/open-positions
+  Error fetching https://www.bidhee.com/open-positions: HTTP Error 404: Not Found
+  Checking job portal: https://www.bidhee.com/work-with-us
+  Error fetching https://www.bidhee.com/work-with-us: HTTP Error 404: Not Found
+  Error fetching https://www.bidhee.com/contact: HTTP Error 404: Not Found
+  Error fetching https://www.bidhee.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://www.bidhee.com/get-in-touch: HTTP Error 404: Not Found
+  Found 1 email(s), 5 job portal(s)
+
+[26/254] Processing...
+
+Scraping: Bits Innovation (https://bitsinnovation.com/)
+  Error fetching https://bitsinnovation.com/: <urlopen error [Errno 111] Connection refused>
+  Error fetching https://bitsinnovation.com/contact: <urlopen error [Errno 111] Connection refused>
+  Error fetching https://bitsinnovation.com/contact-us: <urlopen error [Errno 111] Connection refused>
+  Error fetching https://bitsinnovation.com/get-in-touch: <urlopen error [Errno 111] Connection refused>
+  Found 0 email(s), 0 job portal(s)
+
+[27/254] Processing...
+
+Scraping: Black Tech (https://www.blacktech.com.np/)
+  Checking job portal: https://www.blacktech.com.np/job
+  Error fetching https://www.blacktech.com.np/job: HTTP Error 404: Not Found
+  Checking job portal: https://www.blacktech.com.np/vacancies
+  Error fetching https://www.blacktech.com.np/vacancies: HTTP Error 404: Not Found
+  Checking job portal: https://www.blacktech.com.np/careers
+  Error fetching https://www.blacktech.com.np/careers: HTTP Error 404: Not Found
+  Error fetching https://www.blacktech.com.np/contact-us: HTTP Error 404: Not Found
+  Error fetching https://www.blacktech.com.np/get-in-touch: HTTP Error 404: Not Found
+  Found 1 email(s), 5 job portal(s)
+
+[28/254] Processing...
+
+Scraping: BlackBox Technologies Pvt. Ltd. (https://www.bboxtech.com/)
+  Checking job portal: https://www.bboxtech.com/work-with-us
+  Error fetching https://www.bboxtech.com/work-with-us: HTTP Error 404: Not Found
+  Checking job portal: https://www.bboxtech.com/career
+  Error fetching https://www.bboxtech.com/career: HTTP Error 404: Not Found
+  Checking job portal: https://www.bboxtech.com/recruitment
+  Error fetching https://www.bboxtech.com/recruitment: HTTP Error 404: Not Found
+  Error fetching https://www.bboxtech.com/contact: HTTP Error 404: Not Found
+  Error fetching https://www.bboxtech.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://www.bboxtech.com/get-in-touch: HTTP Error 404: Not Found
+  Found 1 email(s), 5 job portal(s)
+
+[29/254] Processing...
+
+Scraping: Blanxer Technologies Pvt. Ltd. (https://www.blanxer.com/)
+  Checking job portal: https://www.blanxer.com/opportunities
+  Error fetching https://www.blanxer.com/opportunities: HTTP Error 404: Not Found
+  Checking job portal: https://www.blanxer.com/work-with-us
+  Error fetching https://www.blanxer.com/work-with-us: HTTP Error 404: Not Found
+  Checking job portal: https://www.blanxer.com/hiring
+  Error fetching https://www.blanxer.com/hiring: HTTP Error 404: Not Found
+  Error fetching https://www.blanxer.com/contact-us: HTTP Error 404: Not Found
+  Error fetching https://www.blanxer.com/get-in-touch: HTTP Error 404: Not Found
+  Found 0 email(s), 5 job portal(s)
+
+[30/254] Processing...
+
+Scraping: Braindigit (https://www.braindigit.com/)
+  Error fetching https://www.braindigit.com/: <urlopen error [Errno -2] Name or service not known>
+  Error fetching https://www.braindigit.com/contact: <urlopen error [Errno -2] Name or service not known>
+  Error fetching https://www.braindigit.com/contact-us: <urlopen error [Errno -2] Name or service not known>
+  Error fetching https://www.braindigit.com/get-in-touch: <urlopen error [Errno -2] Name or service not known>
+  Found 0 email(s), 0 job portal(s)
+
+[31/254] Processing...
+
+Scraping: BroadLink Network and Communication Pvt. Ltd. (https://broadlink.com.np/)
+  Checking job portal: https://broadlink.com.np/job

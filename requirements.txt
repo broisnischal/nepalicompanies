@@ -1,0 +1,8 @@
+# Optional dependencies for enhanced web scraping
+# Uncomment if you want to use BeautifulSoup for better HTML parsing
+# beautifulsoup4>=4.9.0
+# lxml>=4.6.0
+
+# For advanced email validation
+# email-validator>=1.1.0
+

@@ -1,0 +1,380 @@
+[
+  {
+    "company_name": "Aayulogic Pvt. Ltd.",
+    "website": "https://aayulogic.com/",
+    "location": "Min Bhawan, Kathmandu",
+    "description": "Software solutions including, but not limited to, web development, web desigining, web/domain hosting and CMS",
+    "emails": [
+      "%20info@aayulogic.com",
+      "hr@aayulogic.com",
+      "info@aayulogic.com"
+    ],
+    "job_portals": [
+      "https://aayulogic.com/join-us",
+      "https://aayulogic.com/career/",
+      "https://aayulogic.com/recruitment",
+      "https://aayulogic.com/job",
+      "https://aayulogic.com/we-are-hiring"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Adex International",
+    "website": "https://adex.ltd/",
+    "location": "Ekantakuna, Lalitpur",
+    "description": "Cloud consulting and IT services company that provides end-to-end solutions including AWS cloud services, DevOps, and IT outsourcing to help businesses optimize operations and drive digital transformation",
+    "emails": [
+      "info@adex.ltd",
+      "info@adexint.com"
+    ],
+    "job_portals": [
+      "https://adex.ltd/job",
+      "https://adex.ltd/hiring",
+      "https://adex.ltd/careers",
+      "https://adex.ltd/recruitment",
+      "https://adex.ltd/open-positions"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Admana Technology Pvt. Ltd.",
+    "website": "https://admana.net/",
+    "location": "Tripureshwor, Kathmandu",
+    "description": "We are a Digital Ad Network Platform through which you can put your ads in 70+ websites of Nepal and pay according to your budget",
+    "emails": [],
+    "job_portals": [
+      "https://admana.net/hiring",
+      "https://admana.net/join-us",
+      "https://admana.net/jobs",
+      "https://admana.net/work-with-us",
+      "https://admana.net/career"
+    ],
+    "scraping_status": "no_emails_found"
+  },
+  {
+    "company_name": "Aegis Software Pvt. Ltd.",
+    "website": "https://aegishms.com/",
+    "location": "Dhantil Lane 1, Lalitpur",
+    "description": "Specializes in software development, property management solutions, business applications, hotel management applications and mobile app development",
+    "emails": [],
+    "job_portals": [
+      "https://aegishms.com/hiring",
+      "https://aegishms.com/recruitment",
+      "https://aegishms.com/work-with-us",
+      "https://aegishms.com/career",
+      "https://aegishms.com/open-positions"
+    ],
+    "scraping_status": "no_emails_found"
+  },
+  {
+    "company_name": "Agile Solutions",
+    "website": "https://agile.com.np",
+    "location": "Dhumbarahi, Kathmandu",
+    "description": "We provide a full range of ERP, CRM, and BI services from implementation to support and development",
+    "emails": [
+      "info@agile.com.np"
+    ],
+    "job_portals": [
+      "https://agile.com.np/we-are-hiring",
+      "https://agile.com.np/vacancies",
+      "https://agile.com.np/work-with-us",
+      "https://agile.com.np/open-positions",
+      "https://agile.com.np/careers"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "AITC International Pvt. Ltd.",
+    "website": "https://aitc.ai",
+    "location": "Radhe Radhe, Bhaktapur",
+    "description": "IT solutions, Web designing, Software development, Digital marketing and App development",
+    "emails": [
+      "info@aitc.ai"
+    ],
+    "job_portals": [
+      "https://aitc.ai/open-positions",
+      "https://aitc.ai/work-with-us",
+      "https://aitc.ai/job",
+      "https://aitc.ai/we-are-hiring",
+      "https://aitc.ai/careers"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Allied Netlink Technology Pvt. Ltd.",
+    "website": "https://ant.com.np/",
+    "location": "Putalisadak, Kathmandu",
+    "description": "Internet Service Provider (ISP)",
+    "emails": [],
+    "job_portals": [],
+    "scraping_status": "no_emails_found"
+  },
+  {
+    "company_name": "Ambarkaar Software Pvt. Ltd.",
+    "website": "https://compliancequest.com/",
+    "location": "Bakhundol, Lalitpur",
+    "description": "Ambarkaar is a subsidiary company of ComplianceQuest, we develop Enterprise Quality Management System in Salesforce",
+    "emails": [
+      "a@zf.frac",
+      "careers@compliancequest.com",
+      "info@compliancequest.com",
+      "kqd@bg.lq",
+      "medevicesiliconvalley@netorgft2728607.onmicrosoft.com",
+      "partner@compliancequest.com"
+    ],
+    "job_portals": [
+      "https://compliancequest.com/we-are-hiring",
+      "https://compliancequest.com/work-with-us",
+      "https://compliancequest.com/job",
+      "https://compliancequest.com/join-us",
+      "https://compliancequest.com/jobs"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Amnil Technologies Pvt. Ltd.",
+    "website": "https://amniltech.com/",
+    "location": "Manbhawan, Lalitpur",
+    "description": "Sharepoint, Web Solutions, Web Development, Web Design, Software Development, Graphic Designs, Mobile Application",
+    "emails": [
+      "info@amniltech.com"
+    ],
+    "job_portals": [
+      "https://amniltech.com/careers",
+      "https://amniltech.com/jobs",
+      "https://amniltech.com/job",
+      "https://amniltech.com/join-us",
+      "https://amniltech.com/we-are-hiring"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Amsoft Technologies",
+    "website": "https://amsoft.com.np",
+    "location": "Gwarko, Lalitpur",
+    "description": "An IT Consulting and Software Company serving in IT related areas since its incorporation",
+    "emails": [],
+    "job_portals": [
+      "https://amsoft.com.np/hiring",
+      "https://amsoft.com.np/opportunities",
+      "https://amsoft.com.np/vacancies",
+      "https://amsoft.com.np/open-positions",
+      "https://amsoft.com.np/recruitment"
+    ],
+    "scraping_status": "no_emails_found"
+  },
+  {
+    "company_name": "Anubhabi Technologies Pvt. Ltd.",
+    "website": "https://www.anubhabi.com/",
+    "location": "Koteshwor, Kathmandu",
+    "description": "At Anubhabi we provide high-end online web and software development solutions to start-ups and medium to large scale companies",
+    "emails": [
+      "hello@anubhabi.com.np"
+    ],
+    "job_portals": [
+      "https://www.anubhabi.com/products/jobportal",
+      "https://www.anubhabi.com/career",
+      "https://www.anubhabi.com/vacancies",
+      "https://www.anubhabi.com/we-are-hiring",
+      "https://www.anubhabi.com/recruitment"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Aspark Systems",
+    "website": "https://asparksys.com/",
+    "location": "Basuki Marg, Kathmandu",
+    "description": "We develop real world projects at such efficiency rate that no other development company can offer",
+    "emails": [],
+    "job_portals": [
+      "https://asparksys.com/opportunities",
+      "https://asparksys.com/careers",
+      "https://asparksys.com/career",
+      "https://asparksys.com/job",
+      "https://asparksys.com/open-positions"
+    ],
+    "scraping_status": "no_emails_found"
+  },
+  {
+    "company_name": "Asterdio Inc.",
+    "website": "https://asterdio.com/",
+    "location": "Sankhamul, Kathmandu",
+    "description": "Web Design/Development, Multimedia Development, Social Media Management and Hosting Solutions",
+    "emails": [],
+    "job_portals": [
+      "https://asterdio.com/job-openings/",
+      "https://asterdio.com/vacancies",
+      "https://asterdio.com/job",
+      "https://asterdio.com/work-with-us",
+      "https://asterdio.com/wp-content/plugins/wp-job-openings/assets/css/general.min.css?ver=3.5.4"
+    ],
+    "scraping_status": "no_emails_found"
+  },
+  {
+    "company_name": "Astra Softech Pvt. Ltd.",
+    "website": "https://www.astrasoftech.com/",
+    "location": "Baneshwor Height, Kathmandu",
+    "description": "Create productivity tools that empower businesses and enterprises to accomplish more in less time",
+    "emails": [
+      "info@astrasoftech.com"
+    ],
+    "job_portals": [
+      "https://www.astrasoftech.com/career",
+      "https://www.astrasoftech.com/opportunities",
+      "https://www.astrasoftech.com/job",
+      "https://www.astrasoftech.com/we-are-hiring",
+      "https://www.astrasoftech.com/join-us"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Astranix Technologies Pvt. Ltd.",
+    "website": "https://astranix.com",
+    "location": "Bharatpur, Chitwan",
+    "description": "Domain Registration, Hosting Solutions, Web Design/Development, Software Development",
+    "emails": [
+      "career@astranix.com",
+      "info@astranix.com",
+      "support@astranix.com"
+    ],
+    "job_portals": [
+      "https://astranix.com/join-us",
+      "https://astranix.com/recruitment",
+      "https://astranix.com/careers",
+      "https://astranix.com/career",
+      "https://astranix.com/job"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Atlas Tek Pvt. Ltd.",
+    "website": "https://atlastek.com.np",
+    "location": "Gyaneshwor, Kathmandu",
+    "description": "An IT company with a specialization in creating new and innovative tools to cater to the need of modern days IT organizations as well as providing enterprise application development",
+    "emails": [
+      "info@atlastek.com.np"
+    ],
+    "job_portals": [
+      "https://atlastek.com.np/job",
+      "https://atlastek.com.np/work-with-us",
+      "https://atlastek.com.np/vacancies",
+      "https://atlastek.com.np/career",
+      "https://atlastek.com.np/join-us"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Avoloft Technologies",
+    "website": "https://avoloft.com/",
+    "location": "Tinkune, Kathmandu",
+    "description": "Delivers cutting-edge SaaS-based LMS and innovative web and mobile app development solutions",
+    "emails": [
+      "example.mail@hum.com",
+      "info@avoloft.com"
+    ],
+    "job_portals": [
+      "https://avoloft.com/jobs",
+      "https://avoloft.com/hiring",
+      "https://avoloft.com/recruitment",
+      "https://avoloft.com/careers",
+      "https://avoloft.com/job"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Awecode",
+    "website": "https://awecode.com/",
+    "location": "Buddhanagar, Kathmandu",
+    "description": "We build awesome applications",
+    "emails": [],
+    "job_portals": [
+      "https://awecode.com/hiring",
+      "https://awecode.com/recruitment",
+      "https://awecode.com/job",
+      "https://awecode.com/careers",
+      "https://awecode.com/vacancies"
+    ],
+    "scraping_status": "no_emails_found"
+  },
+  {
+    "company_name": "Ayat Digital Pvt. Ltd.",
+    "website": "https://www.ayatdigital.com/",
+    "location": "Balkhu, Kathmandu",
+    "description": "We innovate, discover, invent and integrate technology to simplify and ease lives",
+    "emails": [
+      "people@ayatdigital.com",
+      "prashant@ayatdigital.com"
+    ],
+    "job_portals": [
+      "https://www.ayatdigital.com/recruitment",
+      "https://www.ayatdigital.com/vacancies",
+      "https://www.ayatdigital.com/opportunities",
+      "https://www.ayatdigital.com/work-with-us",
+      "https://www.ayatdigital.com/open-positions"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "Axios Softwork",
+    "website": "https://axiossoftworks.com/",
+    "location": "Banepa, Kavrepalanchowk",
+    "description": "Offer commercial organizations cutting-edge intelligent technical solutions and services on web development and mobile app development",
+    "emails": [],
+    "job_portals": [
+      "https://axiossoftworks.com/career",
+      "https://axiossoftworks.com/we-are-hiring",
+      "https://axiossoftworks.com/open-positions",
+      "https://axiossoftworks.com/opportunities",
+      "https://axiossoftworks.com/vacancies"
+    ],
+    "scraping_status": "no_emails_found"
+  },
+  {
+    "company_name": "Bajra Technologies",
+    "website": "https://bajratechnologies.com/",
+    "location": "Tinkune, Kathmandu",
+    "description": "We are a technology company that primarily focuses and excels in building software which bring our customer's ideas to life",
+    "emails": [],
+    "job_portals": [
+      "https://bajratechnologies.com/job",
+      "https://bajratechnologies.com/opportunities",
+      "https://bajratechnologies.com/open-positions",
+      "https://bajratechnologies.com/careers",
+      "https://bajratechnologies.com/career"
+    ],
+    "scraping_status": "no_emails_found"
+  },
+  {
+    "company_name": "BatchNepal Consultancy",
+    "website": "https://batchnepal.com/",
+    "location": "Bishalnagar, Dhangadhi",
+    "description": "Leader in IT services, consulting, outsourcing, and business solutions, leverages technology for business transformation and success",
+    "emails": [
+      "support@batchnepal.com",
+      "youremail@company.com"
+    ],
+    "job_portals": [
+      "https://batchnepal.com/jobs",
+      "https://batchnepal.com/join-us",
+      "https://batchnepal.com/we-are-hiring",
+      "https://batchnepal.com/opportunities",
+      "https://batchnepal.com/open-positions"
+    ],
+    "scraping_status": "success"
+  },
+  {
+    "company_name": "BerryBytes",
+    "website": "https://www.berrybytes.com/",
+    "location": "Patan, Lalitpur",
+    "description": "Technology Accelerators getting noticeable change through Kubernetes CI/CD, DevSecOps, Cloud Native Apps Development",
+    "emails": [],
+    "job_portals": [
+      "https://www.berrybytes.com/opportunities",
+      "https://www.berrybytes.com/job",
+      "https://www.berrybytes.com/careers",
+      "https://www.berrybytes.com/careers/",
+      "https://www.berrybytes.com/join-us"
+    ],
+    "scraping_status": "no_emails_found"
+  }
+]

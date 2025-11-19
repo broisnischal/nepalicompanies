@@ -1,0 +1,72 @@
+[
+  {
+    "to": "%20info@aayulogic.com",
+    "company_name": "Aayulogic Pvt. Ltd.",
+    "company_website": "https://aayulogic.com/",
+    "location": "Min Bhawan, Kathmandu",
+    "job_portals": [
+      "https://aayulogic.com/join-us",
+      "https://aayulogic.com/career/",
+      "https://aayulogic.com/recruitment",
+      "https://aayulogic.com/job",
+      "https://aayulogic.com/we-are-hiring"
+    ],
+    "status": "pending"
+  },
+  {
+    "to": "hr@aayulogic.com",
+    "company_name": "Aayulogic Pvt. Ltd.",
+    "company_website": "https://aayulogic.com/",
+    "location": "Min Bhawan, Kathmandu",
+    "job_portals": [
+      "https://aayulogic.com/join-us",
+      "https://aayulogic.com/career/",
+      "https://aayulogic.com/recruitment",
+      "https://aayulogic.com/job",
+      "https://aayulogic.com/we-are-hiring"
+    ],
+    "status": "pending"
+  },
+  {
+    "to": "info@aayulogic.com",
+    "company_name": "Aayulogic Pvt. Ltd.",
+    "company_website": "https://aayulogic.com/",
+    "location": "Min Bhawan, Kathmandu",
+    "job_portals": [
+      "https://aayulogic.com/join-us",
+      "https://aayulogic.com/career/",
+      "https://aayulogic.com/recruitment",
+      "https://aayulogic.com/job",
+      "https://aayulogic.com/we-are-hiring"
+    ],
+    "status": "pending"
+  },
+  {
+    "to": "info@adex.ltd",
+    "company_name": "Adex International",
+    "company_website": "https://adex.ltd/",
+    "location": "Ekantakuna, Lalitpur",
+    "job_portals": [
+      "https://adex.ltd/job",
+      "https://adex.ltd/hiring",
+      "https://adex.ltd/careers",
+      "https://adex.ltd/recruitment",
+      "https://adex.ltd/open-positions"
+    ],
+    "status": "pending"
+  },
+  {
+    "to": "info@adexint.com",
+    "company_name": "Adex International",
+    "company_website": "https://adex.ltd/",
+    "location": "Ekantakuna, Lalitpur",
+    "job_portals": [
+      "https://adex.ltd/job",
+      "https://adex.ltd/hiring",
+      "https://adex.ltd/careers",
+      "https://adex.ltd/recruitment",
+      "https://adex.ltd/open-positions"
+    ],
+    "status": "pending"
+  }
+]
